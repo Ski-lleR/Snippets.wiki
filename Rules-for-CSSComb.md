@@ -30,6 +30,6 @@ Property are ordered like this :
 18. Strange property 1  
 19. Strange property 2  
 
-I know there is a lot of property with all vendor specific, but the reason is because i use autoprefixer before running CSSComb, and i support IE >= 8 | Android >= 2.1.
+I know there is a lot of property with all vendor specific, but the reason is because i use autoprefixer before running CSSComb, and i support IE >= 8 | Android >= 2.1, so that prevent some property to finish unordered at bottom.
 
 If you have idea to improve the order, use the Issues tracker.
