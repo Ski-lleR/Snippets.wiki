@@ -1,1 +1,5 @@
-Welcome to the Snippets-WebDev wiki!
+# Snippets list
+
+Follow link if you want more info
+
+* Rules for **CSSComb**
