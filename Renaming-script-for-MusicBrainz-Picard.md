@@ -96,6 +96,11 @@ $set(_variousArtistsFolder,Various/)
 ## Further improvement
 - When renaming 2 Disc of same album with different source (for example CD/Digital), we end-up with 2 different folder, each one containing a CD. It's not problematic, but may be annoying for someone.
 - Slash keep to be replaced with underscore, i've not found working solution for now
+- Add setting to hide media type
+- Possibility to add status
+- Add setting to hide year
+- Possibility to keep multi-disc in same folder (with 001/201 naming)
+- A way to place some element (like year before folder name etc...) in a easy fashion
 - FEEL FREE TO IMPROVE THE SCRIPT AND SEND PUSH REQUEST
 
 ---
