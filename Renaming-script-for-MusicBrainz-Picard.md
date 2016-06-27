@@ -1,0 +1,105 @@
+## [Download](https://github.com/Ski-lleR/Snippets-WebDev/blob/master/picard-renaming-script) the file
+
+**Here is a script for music renaming in MusicBrainz Picard.**
+
+## Features :
+- Organize root music folder with last.fm category OR artist initial
+- Can use custom sub-folder for each main type [Album/Single/EP...]
+- Can use custom sub-folder for compilation [!various]
+- Exclude type album from using sub-folder
+- Custom folder for soundtrack/various
+- Alphabetize artist without leading "The"
+- Improve tag displaying on some device
+- Filtered character for files & folders naming
+- Include media type in folder name [when it's not CD]
+- Sub-folder for multi-disc [setting to disable sub-folder]
+- Custom settings
+
+## Needed :
+- Last.fm.ng plug-in [for category trending]
+  -> https://github.com/fdemmer/Picard-Last.fm.ng-Plugin
+- Disable option like Unicode to ASCII, remove non ASCII etc...since the script replace certains characters with there Unicode equivalent.
+
+## PATH SAMPLE [with defaults settings] :
+
+★ 1st level ★  
+~/Music/SoundTracks  
+~/Music/Various  
+~/Music/Category  
+
+★ 2nd level ★  
+~/Music/SoundTracks/Album name - 2016 [Vinyl]  
+~/Music/Various/Album name - 2016 [Vinyl]  
+~/Music/Category/Artist, The  
+
+★ 3rd level ★  
+~/Music/SoundTracks/Album name - 2016 [Vinyl]/CD1~subtitle  
+~/Music/Various/Album name - 2016 [Vinyl]/CD1~subtitle  
+~/Music/Category/Artist, The/Compilations  
+~/Music/Category/Artist, The/Singles  
+~/Music/Category/Artist, The/EP  
+~/Music/Category/Artist, The/Album name - 2016 [Vinyl]  
+
+★ 4th level ★  
+~/Music/SoundTracks/Album name - 2016 [Vinyl]/CD1~subtitle/01. Track.flac  
+~/Music/Various/Album name - 2016 [Vinyl]/CD1~subtitle/01. Track.flac  
+~/Music/Category/Artist, The/Compilations/Album name - 2016 [Vinyl]  
+~/Music/Category/Artist, The/Singles/Album name - 2016 [Vinyl]  
+~/Music/Category/Artist, The/EP/Album name - 2016 [Vinyl]  
+~/Music/Category/Artist, The/Album name - 2016 [Vinyl]/CD1~subtitle  
+
+★ 5eme level ★  
+~/Music/Category/Artist, The/Compilations/Album name - 2016 [Vinyl]/CD1~subtitle  
+~/Music/Category/Artist, The/Singles/Album name - 2016 [Vinyl]/CD1~subtitle  
+~/Music/Category/Artist, The/EP/Album name - 2016 [Vinyl]/CD1~subtitle  
+~/Music/Category/Artist, The/Album name - 2016 [Vinyl]/CD1~subtitle/01. Track.flac  
+
+★ 6eme level ★  
+~/Music/Category/Artist, The/Compilations/Album name - 2016 [Vinyl]/CD1~subtitle/01. Track.flac  
+~/Music/Category/Artist, The/Singles/Album name - 2016 [Vinyl]/CD1~subtitle/01. Track.flac  
+~/Music/Category/Artist, The/EP/Album name - 2016 [Vinyl]/CD1~subtitle/01. Track.flac  
+
+
+## Available settings :  
+$set(_separateByTypeInArtistFolder,1)
+> If activated, album are separated by type in artist folder (Album/Single/Compilation etc...)
+
+$set(_separateAlbum,0)
+> If activated, albums will go into "artiste/albums/album name". Personally i prefer keeping all albums at root of artist folder.
+
+$set(_useSubDiscFolder,1)
+> If activated, multi-disc will use a sub-folder (Album name/CD1/...), otherwise CD number will be after album name.
+
+$set(_showDiscSubtitle,1)
+> If activated, subtitle will be displayed next to CD number
+
+$set(_orderType,1)
+> Use 1 to to have folder at root of your music dir ordered by category, directly scraped from last.fm with last.fm.ng.
+> Use 2 to to have folder at root of your music dir ordered by artist initial (#, A/Arthur, B/Benny)
+
+$set(_albumSubFolder,Albums/)  
+$set(_singlesSubFolder,Singles/)  
+$set(_epSubFolder,EP/)  
+$set(_broadcastSubFolder,Broadcast/)  
+$set(_otherSubFolder,Others/)  
+> Name of the different sub-folder used when <_separateByTypeInArtistFolder> is active
+
+$set(_compilationsSubFolder,Compilations/)
+> Name of the compilations sub-folder (compilation who belong to artist, see below for various compilation)
+
+$set(_soundTracksFolder,SoundTracks/)  
+$set(_variousArtistsFolder,Various/)
+> Name of SoundTrack & Various artist folder
+
+---
+
+## Further improvement
+- When renaming 2 Disc of same album with different source (for example CD/Digital), we end-up with 2 different folder, each one containing a CD. It's not problematic, but may be annoying for someone.
+- Slash keep to be replaced with underscore, i've not found working solution for now
+- FEEL FREE TO IMPROVE THE SCRIPT AND SEND PUSH REQUEST
+
+---
+
+## Thanks to
+**avibrazil for his filter**
+https://github.com/avibrazil/picard-scripting
