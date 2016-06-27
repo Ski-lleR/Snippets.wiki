@@ -18,9 +18,9 @@
 ## Needed :
 - Last.fm.ng plug-in [for category trending]
   -> https://github.com/fdemmer/Picard-Last.fm.ng-Plugin
-- Disable option like Unicode to ASCII, remove non ASCII etc...since the script replace certains characters with there Unicode equivalent.
+- Disable option like Unicode to ASCII, remove non ASCII etc...since the script replace certain characters with there Unicode equivalent.
 
-## PATH SAMPLE [with defaults settings] :
+## Path sample [with defaults settings] :
 
 ★ 1st level ★  
 ~/Music/SoundTracks  
@@ -102,7 +102,6 @@ $set(_variousArtistsFolder,Various/)
 - Possibility to keep multi-disc in same folder (with 001/201 naming)
 - A way to place some element (like year before folder name etc...) in a easy fashion
 - Because "Compilation" is a secondary type, and because it's possible to have multiple secondary type, i've been forced to use a technique for type ordering, basically i first check if it's a compilation, if yes move it to sub-folder, if not check main type one by one to find the good sub-folder.
-- FEEL FREE TO IMPROVE THE SCRIPT AND SEND PUSH REQUEST
 
 ---
 
