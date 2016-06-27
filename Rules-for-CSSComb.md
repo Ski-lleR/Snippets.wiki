@@ -1,4 +1,4 @@
-## [Download](https://github.com/Ski-lleR/Snippets-WebDev/blob/master/csscomb.json) the file
+## [Download](https://github.com/Ski-lleR/Snippets-WebDev/blob/master/CSS/csscomb.json) the file
 
 I've set the option for css look like this after parsing (feel free to modify like you want) :  
 `.example {`  
