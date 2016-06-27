@@ -1,4 +1,4 @@
-## [Download](https://github.com/Ski-lleR/Snippets-WebDev/blob/master/picard-renaming-script) the file
+## [Download](https://github.com/Ski-lleR/Snippets-WebDev/blob/master/Media/picard-renaming-script) the file
 
 **Here is a script for music renaming in MusicBrainz Picard.**
 
