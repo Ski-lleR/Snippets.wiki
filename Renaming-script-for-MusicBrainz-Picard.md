@@ -101,6 +101,7 @@ $set(_variousArtistsFolder,Various/)
 - Add setting to hide year
 - Possibility to keep multi-disc in same folder (with 001/201 naming)
 - A way to place some element (like year before folder name etc...) in a easy fashion
+- Because "Compilation" is a secondary type, and because it's possible to have multiple secondary type, i've been forced to use a technique for type ordering, basically i first check if it's a compilation, if yes move it to sub-folder, if not check main type one by one to find the good sub-folder.
 - FEEL FREE TO IMPROVE THE SCRIPT AND SEND PUSH REQUEST
 
 ---
