@@ -133,7 +133,6 @@ $set(_variousArtistsFolder,Various/)
 - Possibility to add status
 - Add setting to hide year
 - A way to place some element (like year before folder name etc...) in a easy fashion
-- Because "Compilation" is a secondary type, and because it's possible to have multiple secondary type, i've been forced to use a technique for type ordering, basically i first check if it's a compilation, if yes move it to sub-folder, if not check main type one by one to find the good sub-folder.
 
 ---
 
