@@ -19,6 +19,9 @@
 - Custom settings
 
 ## Changelog :
+#### [0.3.5] - 2016-07-10
+- [Changed] Add leading zero to disc tag when disc count>9 (eg. AlbumName/CD01)
+
 #### [0.3.4] - 2016-07-10
 - [Fixed] Subtitle position was landing after media type
 
