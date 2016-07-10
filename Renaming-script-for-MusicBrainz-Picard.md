@@ -19,6 +19,13 @@
 - Custom settings
 
 ## Changelog :
+#### [0.3.2] - 2016-07-10
+- [Fixed] Fix typo when getting if it's EP
+
+#### [0.3.1] - 2016-07-10
+- [Added] Handle live for main type
+- [Fixed] Main type ordering now check for Compilation->Live->Single->EP->Broadcast->Other->Album (i do this because tag type can be "album; live", so with the old method we ended up with path like Album/Lives/AlbumName, now it's Lives/AlbumName)
+
 #### [0.2.0] - 2016-07-10
 - [Added] Custom folder tag for multi-disc CD/Vinyl [CD1/Disc1]
 - [Added] Put multi-CD release in same folder [naming become 101/102/201...]
