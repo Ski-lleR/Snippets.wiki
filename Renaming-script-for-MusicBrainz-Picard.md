@@ -19,6 +19,9 @@
 - Custom settings
 
 ## Changelog :
+#### [0.3.3] - 2016-07-10
+- [Changed] Better handing of main/secondary type ordering
+
 #### [0.3.2] - 2016-07-10
 - [Fixed] Fix typo when getting if it's EP
 
