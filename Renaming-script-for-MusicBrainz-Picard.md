@@ -19,6 +19,9 @@
 - Custom settings
 
 ## Changelog :
+#### [0.3.4] - 2016-07-10
+- [Fixed] Subtitle position was landing after media type
+
 #### [0.3.3] - 2016-07-10
 - [Changed] Better handing of main/secondary type ordering
 
