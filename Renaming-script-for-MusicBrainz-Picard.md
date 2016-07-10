@@ -81,7 +81,7 @@ $set(_separateAlbum,0)
 > If activated, albums will go into "artiste/albums/album name". Personally i prefer keeping all albums at root of artist folder.
 
 $set(_useMusicBrainzStyleForVinylTrack,1)
-> If activated, track number will use musicbrainz style (A1/A2/B1...).
+> If activated, vinyl track number will use musicbrainz style (A1/A2/B1...).
 
 $set(_useSubDiscFolder,1)
 > If activated, multi-disc will use a sub-folder (Album name/CD1/...), otherwise CD number will be after album name.
