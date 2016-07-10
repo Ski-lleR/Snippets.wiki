@@ -20,9 +20,10 @@
 
 ## Changelog :
 #### [0.2.0] - 2016-07-10
-- [ADDED] Custom folder tag for multi-disc CD/Vinyl [CD1/Disc1]
-- [ADDED] Put multi-CD release in same folder [naming become 101/102/201...]
-- [ADDED] Vinyl can use musicbrainz style for track [A1/A2/B1...]
+- [Added] Custom folder tag for multi-disc CD/Vinyl [CD1/Disc1]
+- [Added] Put multi-CD release in same folder [naming become 101/102/201...]
+- [Added] Vinyl can use musicbrainz style for track [A1/A2/B1...]
+- [Changed] Code cleanup in multi-disc naming to prevent duplicate code
 
 #### [0.1.0] - 2016-06-26
 - Initial release
