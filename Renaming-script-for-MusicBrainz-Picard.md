@@ -13,7 +13,18 @@
 - Filtered character for files & folders naming
 - Include media type in folder name [when it's not CD]
 - Sub-folder for multi-disc [setting to disable sub-folder]
+- Custom folder tag for multi-disc CD/Vinyl [CD1/Disc1 by default]
+- Put multi-CD release in same folder [naming become 101/102/201...]
+- Vinyl can use musicbrainz style for track [A1/A2/B1...]
 - Custom settings
+
+## Changelog :
+### [0.2.0] - 2016-07-10
+- [ADDED] Custom folder tag for multi-disc CD/Vinyl [CD1/Disc1]
+- [ADDED] Put multi-CD release in same folder [naming become 101/102/201...]
+- [ADDED] Vinyl can use musicbrainz style for track [A1/A2/B1...]
+### [0.1.0] - 2016-06-26
+- Initial release
 
 ## Needed :
 - Last.fm.ng plug-in [for category trending]
@@ -67,11 +78,21 @@ $set(_separateByTypeInArtistFolder,1)
 $set(_separateAlbum,0)
 > If activated, albums will go into "artiste/albums/album name". Personally i prefer keeping all albums at root of artist folder.
 
+$set(_useMusicBrainzStyleForVinylTrack,1)
+> If activated, track number will use musicbrainz style (A1/A2/B1...).
+
 $set(_useSubDiscFolder,1)
 > If activated, multi-disc will use a sub-folder (Album name/CD1/...), otherwise CD number will be after album name.
 
+$set(_mergeDiscWhenNotUsingSubfolder,0)
+> If activated, and subfolder for disc disabled, multi-disc will reside in the same folder. To prevent having track unordered (eg. track 01 of CD1/CD2 at top in folder listing), disc number will be prepend to track number (101. Supermusic / 201. Extramusic)
+
 $set(_showDiscSubtitle,1)
 > If activated, subtitle will be displayed next to CD number
+
+$set(_nameForTypeCD,CD)
+$set(_nameForTypeVinyl,Disc)
+> Name of disc tag when having multi-disc and using useSubDiscFolder or not using useSubDiscFolder/mergeDiscWhenNotUsingSubfolder (Albert/Superdisc/CD1, Albert/Superdisc [CD1], Albert/Superdisc/Disc1, Albert/Superdisc [Disc1])
 
 $set(_orderType,1)
 > Use 1 to to have folder at root of your music dir ordered by category, directly scraped from last.fm with last.fm.ng.
@@ -99,7 +120,6 @@ $set(_variousArtistsFolder,Various/)
 - Add setting to hide media type
 - Possibility to add status
 - Add setting to hide year
-- Possibility to keep multi-disc in same folder (with 001/201 naming)
 - A way to place some element (like year before folder name etc...) in a easy fashion
 - Because "Compilation" is a secondary type, and because it's possible to have multiple secondary type, i've been forced to use a technique for type ordering, basically i first check if it's a compilation, if yes move it to sub-folder, if not check main type one by one to find the good sub-folder.
 
