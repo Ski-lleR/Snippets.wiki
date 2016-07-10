@@ -92,7 +92,7 @@ $set(_mergeDiscWhenNotUsingSubfolder,0)
 $set(_showDiscSubtitle,1)
 > If activated, subtitle will be displayed next to CD number
 
-$set(_nameForTypeCD,CD)
+$set(_nameForTypeCD,CD)  
 $set(_nameForTypeVinyl,Disc)
 > Name of disc tag when having multi-disc and using useSubDiscFolder or not using useSubDiscFolder/mergeDiscWhenNotUsingSubfolder (Albert/Superdisc/CD1, Albert/Superdisc [CD1], Albert/Superdisc/Disc1, Albert/Superdisc [Disc1])
 
