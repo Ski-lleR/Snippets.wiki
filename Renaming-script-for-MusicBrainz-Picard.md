@@ -19,6 +19,11 @@
 - Custom settings
 
 ## Changelog :
+#### [0.4.2] - 2016-07-31
+- [Added]  Setting to use first letter of artist first/last name
+- [Changed] Use date instead of original date for folder naming (avoid 2 variant of one album with the same name to end up in the same folder)
+- [Changed] No more empty bracket when media type is undefined
+
 #### [0.3.5] - 2016-07-10
 - [Changed] Add leading zero to disc tag when disc count>9 (eg. AlbumName/CD01)
 
@@ -112,9 +117,13 @@ $set(_nameForTypeCD,CD)
 $set(_nameForTypeVinyl,Disc)
 > Name of disc tag when having multi-disc and using useSubDiscFolder or not using useSubDiscFolder/mergeDiscWhenNotUsingSubfolder (Albert/Superdisc/CD1, Albert/Superdisc [CD1], Albert/Superdisc/Disc1, Albert/Superdisc [Disc1])
 
-$set(_orderType,1)
+$set(_orderTypeForRoot,1)
 > Use 1 to to have folder at root of your music dir ordered by category, directly scraped from last.fm with last.fm.ng.
 > Use 2 to to have folder at root of your music dir ordered by artist initial (#, A/Arthur, B/Benny)
+
+$set(_orderTypeForArtist,2)
+> Use 1 to have artist folder use first letter of first name for ordering (Avril Lavigne)
+> Use 2 to have artist folder use first letter of last name for ordering (Lavigne, Avril)
 
 $set(_albumSubFolder,Albums/)  
 $set(_singlesSubFolder,Singles/)  
